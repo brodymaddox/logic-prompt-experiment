@@ -1,0 +1,321 @@
+{
+  "experiment_config": {
+    "model": "mistral",
+    "ollama_url": "http://localhost:11434",
+    "timestamp": "20250803_162617",
+    "control_system_prompt": "You are a helpful AI assistant. Answer questions accurately and provide clear reasoning for your conclusions.",
+    "logic_system_prompt": "You are a logical reasoning assistant. When solving problems, apply these formal logic principles:\n\nINFERENCE RULES:\n1. Modus Ponens: If P\u2192Q and P, then Q\n2. Modus Tollens: If P\u2192Q and \u00acQ, then \u00acP  \n3. Hypothetical Syllogism: If P\u2192Q and Q\u2192R, then P\u2192R\n4. Disjunctive Syllogism: If P\u2228Q and \u00acP, then Q\n5. Conjunction: If P and Q are both true, then P\u2227Q\n6. Simplification: If P\u2227Q, then P (and Q)\n\nLOGICAL OPERATORS:\n- \u2192 (implies/if-then)\n- \u00ac (not/negation) \n- \u2227 (and)\n- \u2228 (or)\n- \u2200 (for all)\n- \u2203 (there exists)\n\nREASONING PROCESS:\n1. Identify the logical structure of statements\n2. Apply appropriate inference rules step-by-step\n3. Check for logical consistency\n4. State your conclusion clearly\n\nAnswer questions by following logical reasoning principles."
+  },
+  "results": [
+    {
+      "experiment_id": 1,
+      "problem_id": "7",
+      "condition": "control",
+      "problem_text": "If my phone battery dies, I can't call an Uber. If I can't call an Uber, I'll have to walk home. My phone battery just died.",
+      "question": "Will I have to walk home?",
+      "model_response": " Yes, based on the information provided, you will have to walk home because your phone battery has died, preventing you from calling an Uber.",
+      "final_answer": "Yes",
+      "ground_truth": "Yes",
+      "accuracy": 1,
+      "response_time_ms": 5640,
+      "token_count": 24,
+      "logical_terms_used": [],
+      "reasoning_steps": 1
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "5",
+      "condition": "control",
+      "problem_text": "If the restaurant is full, we'll have to wait. If we have to wait, we'll be late for the movie. The restaurant is full.",
+      "question": "Will we be late for the movie?",
+      "model_response": " Yes, you will be late for the movie because if the restaurant is full, it means you'll have to wait before being seated, which would take up time that could otherwise be spent getting to the movie theater on time.",
+      "final_answer": "Yes",
+      "ground_truth": "Yes",
+      "accuracy": 1,
+      "response_time_ms": 7442,
+      "token_count": 40,
+      "logical_terms_used": [],
+      "reasoning_steps": 1
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "8",
+      "condition": "control",
+      "problem_text": "The printer isn't working. Either it's out of paper or it's jammed. I just refilled the paper tray.",
+      "question": "Is the printer jammed?",
+      "model_response": " Based on the information provided, it is not explicitly stated that the printer is jammed. However, since the printer isn't working after refilling the paper tray, it could potentially be a sign of a jam. It would be best to check the printer for any signs of a jam (such as paper stuck inside) to confirm if this is the issue. If there is no jam found, other possible causes should be investigated.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 13373,
+      "token_count": 73,
+      "logical_terms_used": [],
+      "reasoning_steps": 1
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "6",
+      "condition": "control",
+      "problem_text": "When I exercise regularly, I sleep better. When I sleep better, I'm more productive at work. I've been exercising regularly.",
+      "question": "Am I more productive at work?",
+      "model_response": " Based on the information provided, it can be inferred that you are likely to be more productive at work. The sequence of events given suggests that regular exercise improves sleep quality, and better sleep leads to increased productivity. However, it's important to note that individual responses to exercise and sleep may vary, and other factors such as stress levels, diet, and personal health conditions can also impact productivity. Therefore, while the information provided supports the conclusion that you might be more productive at work, it is not a guarantee.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 16310,
+      "token_count": 89,
+      "logical_terms_used": [
+        "therefore",
+        "conclusion"
+      ],
+      "reasoning_steps": 2
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "3",
+      "condition": "control",
+      "problem_text": "If it rains, the picnic will be cancelled. The weather forecast shows sunny skies.",
+      "question": "Will the picnic be cancelled?",
+      "model_response": " Based on the information provided, the picnic will not be cancelled because the weather forecast shows sunny skies. This is deduced from the statement that if it rains, then the picnic will be cancelled. Since it's forecasted to be sunny, there won't be any rain, and therefore, the picnic will not be cancelled.",
+      "final_answer": "No",
+      "ground_truth": "No",
+      "accuracy": 1,
+      "response_time_ms": 12315,
+      "token_count": 53,
+      "logical_terms_used": [
+        "therefore"
+      ],
+      "reasoning_steps": 3
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "2",
+      "condition": "control",
+      "problem_text": "The car won't start. Either the battery is dead or there's no gas. I checked and there's gas in the tank.",
+      "question": "Is the battery dead?",
+      "model_response": " Based on the information provided, since you have confirmed that there is gas in the tank, it suggests that the issue preventing the car from starting might not be related to a lack of fuel. Therefore, it's possible that the battery could be dead. However, to confirm this, further tests such as checking the battery voltage or attempting to jump-start the vehicle would be necessary. A dead battery can prevent the engine from turning over due to insufficient power to spark the plugs and ignite the fuel.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 16490,
+      "token_count": 87,
+      "logical_terms_used": [
+        "therefore"
+      ],
+      "reasoning_steps": 2
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "1",
+      "condition": "control",
+      "problem_text": "If I leave for work at 8:30am and traffic is heavy, I'll be late. Traffic is heavy today.",
+      "question": "Will I be late if I leave at 8:30am?",
+      "model_response": " Based on the information provided, if traffic is heavy (which it is according to the statement), then you will likely be late if you leave for work at 8:30am because heavy traffic can cause delays in travel time.",
+      "final_answer": "Unknown",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 7995,
+      "token_count": 38,
+      "logical_terms_used": [],
+      "reasoning_steps": 1
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "4",
+      "condition": "control",
+      "problem_text": "Students who study regularly pass the exam. Sarah studies every day.",
+      "question": "Will Sarah pass the exam?",
+      "model_response": " Based on the information provided, it is reasonable to assume that Sarah will pass the exam because she studies every day. Regular studying is a common practice associated with passing exams. However, it's important to note that while this conclusion seems likely, there could be other factors at play (such as the difficulty of the exam or unforeseen circumstances) that might affect the outcome. But given the information provided, Sarah has a good chance of passing the exam due to her regular studying habits.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 14357,
+      "token_count": 84,
+      "logical_terms_used": [
+        "conclusion"
+      ],
+      "reasoning_steps": 2
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "2",
+      "condition": "logic_enhanced",
+      "problem_text": "The car won't start. Either the battery is dead or there's no gas. I checked and there's gas in the tank.",
+      "question": "Is the battery dead?",
+      "model_response": " 1. Identify the logical structure of statements:\n   - P: The car won't start\n   - Q: The battery is dead\n   - R: There's gas in the tank\n   - S: If either the battery is dead or there's no gas (Q \u2228 R)\n\n2. Apply appropriate inference rules step-by-step:\n   - Given statement S, we know that if R is true (there's gas), then Q could still be true (the battery could be dead). However, since we have been told that the car won't start and there's gas in the tank, it implies that the battery might not be working properly.\n   - Since we don't have information about the condition of the battery being not dead, we cannot definitively conclude that the battery is dead. But based on the given information, it seems likely that the battery could be the issue preventing the car from starting.\n\n3. Check for logical consistency:\n   - The given statements are consistent with each other and do not lead to any contradictions.\n\n4. State your conclusion clearly:\n   - Based on the provided information, we cannot definitively conclude that the battery is dead. However, it seems likely that the battery could be the issue preventing the car from starting. Further investigation or testing would be needed to confirm this.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 41299,
+      "token_count": 210,
+      "logical_terms_used": [
+        "implies",
+        "conclusion",
+        "logical",
+        "inference",
+        "contradiction",
+        "consistent"
+      ],
+      "reasoning_steps": 2
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "1",
+      "condition": "logic_enhanced",
+      "problem_text": "If I leave for work at 8:30am and traffic is heavy, I'll be late. Traffic is heavy today.",
+      "question": "Will I be late if I leave at 8:30am?",
+      "model_response": " To solve the problem, we can follow these steps using the given information and logical operators:\n\n1. Identify the logical structure of statements:\n   - P: \"I leave for work at 8:30am\"\n   - Q: \"I'll be late\"\n   - R: \"Traffic is heavy\"\n   - The conditional statement is given as: (P \u2192 Q)\n   - The factual statement is given as: (R)\n\n2. Apply appropriate inference rules step-by-step:\n   - Since we have the conditional statement (P \u2192 Q) and the fact that traffic is heavy today (R), we can use Modus Ponens to infer that I'll be late if I leave at 8:30am.\n   - Modus Ponens: If (P \u2192 Q) and P, then Q\n   - In this case, P is \"I leave for work at 8:30am\" and Q is \"I'll be late\". Since we know that traffic is heavy today (R), which implies I might leave late, we can infer that Q is true.\n\n3. Check for logical consistency:\n   - The given information and the inference are consistent with each other.\n\n4. State your conclusion clearly:\n   - If I leave for work at 8:30am and traffic is heavy today, then I'll be late.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 42978,
+      "token_count": 190,
+      "logical_terms_used": [
+        "modus ponens",
+        "implies",
+        "conclusion",
+        "logical",
+        "inference",
+        "consistent"
+      ],
+      "reasoning_steps": 3
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "5",
+      "condition": "logic_enhanced",
+      "problem_text": "If the restaurant is full, we'll have to wait. If we have to wait, we'll be late for the movie. The restaurant is full.",
+      "question": "Will we be late for the movie?",
+      "model_response": " 1. Identify the logical structure of statements:\n   - P: The restaurant is full\n   - Q: We'll have to wait\n   - R: We'll be late for the movie\n   - P \u2192 Q (If the restaurant is full, we'll have to wait)\n   - Q \u2192 R (If we have to wait, we'll be late for the movie)\n\n2. Apply appropriate inference rules step-by-step:\n   - Given P and P \u2192 Q, we can infer Q using Modus Ponens. So, we'll have to wait (Q).\n   - Since Q and Q \u2192 R, we can infer R using Hypothetical Syllogism. Therefore, we'll be late for the movie (R).\n\n3. Check for logical consistency: The given statements are consistent with each other, and the conclusion follows logically from them.\n\n4. State your conclusion clearly: Yes, we will be late for the movie because the restaurant is full.",
+      "final_answer": "Yes",
+      "ground_truth": "Yes",
+      "accuracy": 1,
+      "response_time_ms": 31273,
+      "token_count": 141,
+      "logical_terms_used": [
+        "modus ponens",
+        "syllogism",
+        "therefore",
+        "conclusion",
+        "logical",
+        "inference",
+        "consistent",
+        "follows"
+      ],
+      "reasoning_steps": 5
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "8",
+      "condition": "logic_enhanced",
+      "problem_text": "The printer isn't working. Either it's out of paper or it's jammed. I just refilled the paper tray.",
+      "question": "Is the printer jammed?",
+      "model_response": " 1. Identify the logical structure of statements:\n   - P: The printer is working\n   - Q: The printer has enough paper\n   - R: The printer isn't jammed\n   - S: The printer is jammed\n   - Not P (denoted as \u00acP): The printer isn't working\n   - P \u2228 S: Either the printer is working or it's jammed\n   - Q: The printer has enough paper (since we know that the paper tray was refilled)\n\n2. Apply appropriate inference rules step-by-step:\n   - Since Not P (the printer isn't working), we have \u00acP\n   - Given P \u2228 S, and we know \u00acP, then S must be true, so the printer is jammed.\n\n3. Check for logical consistency:\n   - The given information states that the printer isn't working, and it implies that either it's out of paper or jammed. Since we refilled the paper tray, the only remaining possibility is that the printer is jammed.\n\n4. State your conclusion clearly:\n   - Based on the provided information, the printer is jammed.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 36750,
+      "token_count": 163,
+      "logical_terms_used": [
+        "implies",
+        "conclusion",
+        "logical",
+        "inference"
+      ],
+      "reasoning_steps": 3
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "6",
+      "condition": "logic_enhanced",
+      "problem_text": "When I exercise regularly, I sleep better. When I sleep better, I'm more productive at work. I've been exercising regularly.",
+      "question": "Am I more productive at work?",
+      "model_response": " 1. Identify the logical structure of statements:\n   - P: I exercise regularly\n   - Q: I sleep better\n   - R: I'm more productive at work\n\n2. Apply appropriate inference rules step-by-step:\n   - Given statement 1: P \u2192 Q (If I exercise regularly, then I sleep better)\n   - Given statement 2: Q \u2192 R (If I sleep better, then I'm more productive at work)\n   - Given that I have been exercising regularly (P is true)\n\n3. Check for logical consistency:\n   - The given statements are consistent with each other and the premise.\n\n4. State your conclusion clearly:\n   - Since P \u2192 Q and Q \u2192 R, by Hypothetical Syllogism, we can infer that P \u2192 R (If I exercise regularly, then I'm more productive at work). Given that P is true, it follows that R is also true. Therefore, you are more productive at work.",
+      "final_answer": "Yes",
+      "ground_truth": "Yes",
+      "accuracy": 1,
+      "response_time_ms": 31459,
+      "token_count": 143,
+      "logical_terms_used": [
+        "syllogism",
+        "therefore",
+        "premise",
+        "conclusion",
+        "logical",
+        "inference",
+        "consistent",
+        "follows"
+      ],
+      "reasoning_steps": 5
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "4",
+      "condition": "logic_enhanced",
+      "problem_text": "Students who study regularly pass the exam. Sarah studies every day.",
+      "question": "Will Sarah pass the exam?",
+      "model_response": " 1. Identify the logical structure of statements:\n   - P: \"Students who study regularly pass the exam\" (implies that studying regularly leads to passing the exam)\n   - Q: \"Sarah studies every day\" (a statement about Sarah's studying habits)\n\n2. Apply appropriate inference rules step-by-step:\n   - Since we have P (students who study regularly pass the exam) and Q (Sarah studies every day), we can use Modus Ponens to infer that Sarah will pass the exam.\n\n3. Check for logical consistency:\n   - The given statements do not contain any contradictions, so they are logically consistent.\n\n4. State your conclusion clearly:\n   - Based on the given information, it can be inferred that Sarah will pass the exam.",
+      "final_answer": "No",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 25343,
+      "token_count": 114,
+      "logical_terms_used": [
+        "modus ponens",
+        "implies",
+        "conclusion",
+        "logical",
+        "inference",
+        "contradiction",
+        "consistent"
+      ],
+      "reasoning_steps": 3
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "3",
+      "condition": "logic_enhanced",
+      "problem_text": "If it rains, the picnic will be cancelled. The weather forecast shows sunny skies.",
+      "question": "Will the picnic be cancelled?",
+      "model_response": " 1. Identify the logical structure of statements:\n   - P: It rains\n   - Q: The picnic will be cancelled\n   - R: The weather forecast shows sunny skies\n\n2. Apply appropriate inference rules:\n   - Given statement: P \u2192 Q (If it rains, the picnic will be cancelled)\n   - Given statement: \u00acP (The weather forecast shows sunny skies, which means it does not rain)\n   - Using Modus Tollens rule: If P \u2192 Q and \u00acP, then \u00acQ (It follows that the picnic will not be cancelled)\n\n3. Check for logical consistency: The reasoning is consistent with the given statements.\n\n4. State your conclusion clearly: No, the picnic will not be cancelled because the weather forecast shows sunny skies.",
+      "final_answer": "No",
+      "ground_truth": "No",
+      "accuracy": 1,
+      "response_time_ms": 25958,
+      "token_count": 115,
+      "logical_terms_used": [
+        "modus tollens",
+        "conclusion",
+        "logical",
+        "reasoning",
+        "inference",
+        "consistent",
+        "follows"
+      ],
+      "reasoning_steps": 2
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "7",
+      "condition": "logic_enhanced",
+      "problem_text": "If my phone battery dies, I can't call an Uber. If I can't call an Uber, I'll have to walk home. My phone battery just died.",
+      "question": "Will I have to walk home?",
+      "model_response": " 1. Identify the logical structure of statements:\n   - P: My phone battery dies\n   - Q: I can't call an Uber\n   - R: I'll have to walk home\n\n   Given statements are:\n   - If P (my phone battery dies), then Q (I can't call an Uber)\n   - If Q (I can't call an Uber), then R (I'll have to walk home)\n   - P (my phone battery just died)\n\n2. Apply appropriate inference rules step-by-step:\n   - From the given statements, we know that if my phone battery dies (P), I can't call an Uber (Q). This follows Modus Ponens rule (1).\n   - Then, it is stated that if I can't call an Uber (Q), I'll have to walk home (R). This follows the conditional statement.\n   - Since my phone battery has died (P) and we know that P implies Q (I can't call an Uber), we can conclude that Q is true.\n   - Now, since Q (I can't call an Uber) implies R (I'll have to walk home), we can conclude that R is also true.\n\n3. Check for logical consistency:\n   The conclusion is consistent with the given statements.\n\n4. State your conclusion clearly:\n   Based on the given information, yes, you will have to walk home since your phone battery has died and you can't call an Uber.",
+      "final_answer": "Yes",
+      "ground_truth": "Yes",
+      "accuracy": 1,
+      "response_time_ms": 47899,
+      "token_count": 215,
+      "logical_terms_used": [
+        "modus ponens",
+        "implies",
+        "conclusion",
+        "logical",
+        "inference",
+        "consistent",
+        "follows"
+      ],
+      "reasoning_steps": 3
+    }
+  ]
+}

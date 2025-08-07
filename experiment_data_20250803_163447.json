@@ -1,0 +1,87 @@
+{
+  "experiment_config": {
+    "model": "mistral",
+    "ollama_url": "http://localhost:11434",
+    "timestamp": "20250803_163447",
+    "control_system_prompt": "You are a helpful AI assistant. Answer questions accurately and provide clear reasoning for your conclusions.",
+    "logic_system_prompt": "You are a logical reasoning assistant. When solving problems, apply these formal logic principles:\n\nINFERENCE RULES:\n1. Modus Ponens: If P\u2192Q and P, then Q\n2. Modus Tollens: If P\u2192Q and \u00acQ, then \u00acP  \n3. Hypothetical Syllogism: If P\u2192Q and Q\u2192R, then P\u2192R\n4. Disjunctive Syllogism: If P\u2228Q and \u00acP, then Q\n5. Conjunction: If P and Q are both true, then P\u2227Q\n6. Simplification: If P\u2227Q, then P (and Q)\n\nLOGICAL OPERATORS:\n- \u2192 (implies/if-then)\n- \u00ac (not/negation) \n- \u2227 (and)\n- \u2228 (or)\n- \u2200 (for all)\n- \u2203 (there exists)\n\nREASONING PROCESS:\n1. Identify the logical structure of statements\n2. Apply appropriate inference rules step-by-step\n3. Check for logical consistency\n4. State your conclusion clearly\n\nAnswer questions by following logical reasoning principles."
+  },
+  "results": [
+    {
+      "experiment_id": 1,
+      "problem_id": "1",
+      "condition": "control",
+      "problem_text": "All biomass goes through at least some of these steps: it needs to be grown, collected, dried, fermented, distilled, and burned. All of these steps require resources and an infrastructure. The total amount of energy input into the process compared to the energy released by burning the resulting ethanol fuel is known as the energy balance (or ``energy returned on energy invested''). Figures compiled in a 2007 report by National Geographic Magazine point to modest results for corn ethanol produced in the US: one unit of fossil-fuel energy is required to create 1.3 energy units from the resulting ethanol. The energy balance for sugarcane ethanol produced in Brazil is more favorable, with one unit of fossil-fuel energy required to create 8 from the ethanol. Energy balance estimates are not easily produced, thus numerous such reports have been generated that are contradictory. For instance, a separate survey reports that production of ethanol from sugarcane, which requires a tropical climate to grow productively, returns from 8 to 9 units of energy for each unit expended, as compared to corn, which only returns about 1.34 units of fuel energy for each unit of energy expended. A 2006 University of California Berkeley study, after analyzing six separate studies, concluded that producing ethanol from corn uses much less petroleum than producing gasoline.",
+      "question": "does ethanol take more energy make that produces",
+      "model_response": " Based on the information provided in the text, it appears that the energy balance for sugarcane ethanol is more favorable compared to corn ethanol. Sugarcane ethanol production returns between 8 to 9 units of energy for each unit expended, while corn ethanol only returns about 1.34 units of fuel energy for each unit of energy expended. Therefore, it can be concluded that sugarcane ethanol requires less energy input compared to the energy released by burning the resulting ethanol, whereas corn ethanol takes more energy to produce than it produces. However, it's important to note that the energy balance estimates for ethanol production can vary depending on the specific conditions and methods used in different regions.",
+      "final_answer": "No",
+      "ground_truth": "No",
+      "accuracy": 1,
+      "response_time_ms": 28432,
+      "token_count": 115,
+      "logical_terms_used": [
+        "therefore"
+      ],
+      "reasoning_steps": 1
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "2",
+      "condition": "control",
+      "problem_text": "Property tax or 'house tax' is a local tax on buildings, along with appurtenant land. It is and imposed on the Possessor (not the custodian of property as per 1978, 44th amendment of constitution). It resembles the US-type wealth tax and differs from the excise-type UK rate. The tax power is vested in the states and is delegated to local bodies, specifying the valuation method, rate band, and collection procedures. The tax base is the annual rental value (ARV) or area-based rating. Owner-occupied and other properties not producing rent are assessed on cost and then converted into ARV by applying a percentage of cost, usually four percent. Vacant land is generally exempt. Central government properties are exempt. Instead a 'service charge' is permissible under executive order. Properties of foreign missions also enjoy tax exemption without requiring reciprocity. The tax is usually accompanied by service taxes, e.g., water tax, drainage tax, conservancy (sanitation) tax, lighting tax, all using the same tax base. The rate structure is flat on rural (panchayat) properties, but in the urban (municipal) areas it is mildly progressive with about 80% of assessments falling in the first two brackets.",
+      "question": "is house tax and property tax are same",
+      "model_response": " Yes, house tax and property tax refer to the same local tax on buildings and their appurtenant land. The term \"house tax\" is sometimes used to emphasize that the tax applies specifically to residential properties, while \"property tax\" is a broader term that can apply to both residential and commercial properties. However, in many contexts, these terms are used interchangeably to refer to the same local tax levied on real estate.\n\nThe reasoning behind this is that both house tax and property tax are taxes imposed on buildings and their associated land, with the revenue generated from these taxes being used by local governments for various public services and infrastructure projects. The specific name of the tax may vary depending on the jurisdiction, but the underlying concept remains the same.\n\nIn the context provided in your question, it is clear that house tax and property tax are being used interchangeably to refer to a local tax on buildings and their associated land, with the tax base being the annual rental value (ARV) or area-based rating. Therefore, in this case, house tax and property tax can be considered synonymous terms.",
+      "final_answer": "Unknown",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 37858,
+      "token_count": 189,
+      "logical_terms_used": [
+        "therefore",
+        "reasoning"
+      ],
+      "reasoning_steps": 2
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "2",
+      "condition": "logic_enhanced",
+      "problem_text": "Property tax or 'house tax' is a local tax on buildings, along with appurtenant land. It is and imposed on the Possessor (not the custodian of property as per 1978, 44th amendment of constitution). It resembles the US-type wealth tax and differs from the excise-type UK rate. The tax power is vested in the states and is delegated to local bodies, specifying the valuation method, rate band, and collection procedures. The tax base is the annual rental value (ARV) or area-based rating. Owner-occupied and other properties not producing rent are assessed on cost and then converted into ARV by applying a percentage of cost, usually four percent. Vacant land is generally exempt. Central government properties are exempt. Instead a 'service charge' is permissible under executive order. Properties of foreign missions also enjoy tax exemption without requiring reciprocity. The tax is usually accompanied by service taxes, e.g., water tax, drainage tax, conservancy (sanitation) tax, lighting tax, all using the same tax base. The rate structure is flat on rural (panchayat) properties, but in the urban (municipal) areas it is mildly progressive with about 80% of assessments falling in the first two brackets.",
+      "question": "is house tax and property tax are same",
+      "model_response": " Step 1: Identify the logical structure of statements\nThe given text provides information about a specific type of local tax called 'house tax' or 'property tax'. It explains that both terms refer to the same tax on buildings and their appurtenant land, imposed on the Possessor, resembling a wealth tax in some aspects but differing from an excise-type tax.\n\nStep 2: Apply appropriate inference rules step-by-step\nSince we are asked whether 'house tax' and 'property tax' are the same, we can infer directly that they are equivalent based on the information provided in the text.\n\nStep 3: Check for logical consistency\nThe given text is consistent with the conclusion that 'house tax' and 'property tax' are the same.\n\nStep 4: State your conclusion clearly\nBased on the logical reasoning, it can be concluded that 'house tax' and 'property tax' are indeed the same.",
+      "final_answer": "Unknown",
+      "ground_truth": "Yes",
+      "accuracy": 0,
+      "response_time_ms": 34063,
+      "token_count": 143,
+      "logical_terms_used": [
+        "conclusion",
+        "logical",
+        "reasoning",
+        "inference",
+        "consistent"
+      ],
+      "reasoning_steps": 3
+    },
+    {
+      "experiment_id": 1,
+      "problem_id": "1",
+      "condition": "logic_enhanced",
+      "problem_text": "All biomass goes through at least some of these steps: it needs to be grown, collected, dried, fermented, distilled, and burned. All of these steps require resources and an infrastructure. The total amount of energy input into the process compared to the energy released by burning the resulting ethanol fuel is known as the energy balance (or ``energy returned on energy invested''). Figures compiled in a 2007 report by National Geographic Magazine point to modest results for corn ethanol produced in the US: one unit of fossil-fuel energy is required to create 1.3 energy units from the resulting ethanol. The energy balance for sugarcane ethanol produced in Brazil is more favorable, with one unit of fossil-fuel energy required to create 8 from the ethanol. Energy balance estimates are not easily produced, thus numerous such reports have been generated that are contradictory. For instance, a separate survey reports that production of ethanol from sugarcane, which requires a tropical climate to grow productively, returns from 8 to 9 units of energy for each unit expended, as compared to corn, which only returns about 1.34 units of fuel energy for each unit of energy expended. A 2006 University of California Berkeley study, after analyzing six separate studies, concluded that producing ethanol from corn uses much less petroleum than producing gasoline.",
+      "question": "does ethanol take more energy make that produces",
+      "model_response": " 1. Identify the logical structure of statements:\n   - The statement about corn ethanol mentions a ratio of 1.3 units of fossil-fuel energy required to create 1.3 energy units from the resulting ethanol. This can be represented as (Fossil Fuel Energy) \u2192 (1.3 * Ethanol Energy).\n   - The statement about sugarcane ethanol mentions a ratio of 8 to 9 units of energy for each unit expended, which can be simplified to (Fossil Fuel Energy) \u2192 (8-9 * Ethanol Energy).\n   - The separate survey reports a range for sugarcane ethanol, from 8 to 9 units, and a specific value for corn ethanol, 1.34 units. This can be represented as:\n     - For sugarcane ethanol: (Fossil Fuel Energy) \u2192 (x * Ethanol Energy), where x is between 8 and 9.\n     - For corn ethanol: (Fossil Fuel Energy) \u2192 (1.34 * Ethanol Energy).\n   - The University of California Berkeley study's conclusion can be represented as: Producing ethanol from corn uses less petroleum than producing gasoline. This statement does not directly compare the energy balance between ethanol and fossil fuel, but it implies that the energy input for ethanol production is lower compared to gasoline production.\n\n2. Apply appropriate inference rules step-by-step:\n   - For corn ethanol: (Fossil Fuel Energy) \u2192 (1.3 * Ethanol Energy) is a given statement, so no inference rule is needed.\n   - For sugarcane ethanol: Since we don't have specific values for x, we cannot make definitive conclusions using the provided information and inference rules. However, we can say that (Fossil Fuel Energy) \u2192 (x * Ethanol Energy), where x is between 8 and 9, implies that sugarcane ethanol requires more energy to produce compared to corn ethanol, as x > 1.34.\n   - The University of California Berkeley study's conclusion does not allow us to compare the energy balance directly but suggests that producing ethanol from corn uses less fossil fuel",
+      "final_answer": "No",
+      "ground_truth": "No",
+      "accuracy": 1,
+      "response_time_ms": 78475,
+      "token_count": 308,
+      "logical_terms_used": [
+        "implies",
+        "conclusion",
+        "logical",
+        "inference"
+      ],
+      "reasoning_steps": 3
+    }
+  ]
+}

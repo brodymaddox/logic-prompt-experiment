@@ -1,0 +1,30 @@
+
+LOGIC REASONING EXPERIMENT RESULTS
+2025-08-03 16:45:36
+============================================================
+
+EXPERIMENT CONFIGURATION:
+- Model: mistral
+- Number of experiments: 1
+- Problems per condition: 1
+- Total test cases: 2
+
+ACCURACY RESULTS:
+- Control Accuracy: 1.000 (100.0%)
+- Logic Enhanced Accuracy: 1.000 (100.0%)
+- Improvement: 0.000 (0.0 percentage points)
+
+PERFORMANCE METRICS:
+- Control Response Time: 40277.0ms
+- Logic Enhanced Response Time: 131915.0ms
+- Control Token Count: 168.0
+- Logic Enhanced Token Count: 340.0
+- Control Reasoning Steps: 0.0
+- Logic Enhanced Reasoning Steps: 3.0
+
+STATISTICAL SIGNIFICANCE:
+
+LOGIC TERM USAGE:
+- premise: 1 times
+- conclusion: 1 times
+- inference: 1 times
