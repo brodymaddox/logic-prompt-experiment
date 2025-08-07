@@ -1,6 +1,5 @@
 import json
 import time
-import os
 import random
 import requests
 import statistics
@@ -10,7 +9,6 @@ from dataclasses import dataclass
 from typing import List, Dict, Any
 from pathlib import Path
 from datetime import datetime
-import concurrent.futures
 import re
 
 @dataclass
@@ -101,9 +99,7 @@ class MathExperiment:
             "response_time_ms": response_time_ms
         }
 
-    def extract_final_answer(self, response: str, ground_truth: str) -> str:
-        response_lower = response.lower()
-        
+    def extract_final_answer(self, response: str) -> str:
         pattern = r'####\s*(\d+(?:\.\d+)?)'
         match = re.search(pattern, response)
         if match:
@@ -137,8 +133,8 @@ class MathExperiment:
             user_prompt = f"Question: {problem.question}\n\nApply logical reasoning principles to solve this step-by-step."
         
         response = self.query_ollama(system_prompt, user_prompt)
-        final_answer = self.extract_final_answer(response["content"], problem.answer)
-        ground_truth = self.extract_final_answer(problem.answer, problem.answer)
+        final_answer = self.extract_final_answer(response["content"])
+        ground_truth = self.extract_final_answer(problem.answer)
         accuracy = 1 if final_answer == ground_truth else 0
         logical_terms = self.count_logical_terms(response["content"])
         reasoning_steps = self.count_reasoning_steps(response["content"])
